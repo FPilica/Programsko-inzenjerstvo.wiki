@@ -1,6 +1,6 @@
 Welcome to the Programsko-inzenjerstvo wiki!
 
-# Programsko inženjerstvo ak.god 2024./2025
+# Programsko inženjerstvo ak.god 2025./2026.
 
 ## Sveučilište u Zagrebu
 
