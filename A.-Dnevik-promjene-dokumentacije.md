@@ -1,8 +1,13 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+| Rev. | Opis promjene/dodatka           | Autori  | Datum      |
+| ---- |:--------------------------------|:------- |:---------- |
+|  0.1 | Napravljen Github, kostur projekta, README, Licenca | Fran Pilica | 10.10.2025. |
+|  0.2 | Napravljen dev branch | Fran Pilica |  |
+|  0.3 | Napravljen frontend branch i wiki page | Ivan Lukić | 22.10.2025. |
+|  0.4 | Napravljen wiki predložak  |Lovre Baus| 22.10.2025 |
+|  0.5 | Započet README | Lovre Baus | 24.10.2025. |
+|  0.6 | Napisani funckijski i nefunckijski zahtjevi | Lovre Baus | 24.10.2025. |
+|  0.7 | Započet prikaz aktivnosti grupe | Lovre Baus | 24.10.2025. |
+|  0.8 | Započet dnevnik promjene dokumentacije | Lovre Baus | 24.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
