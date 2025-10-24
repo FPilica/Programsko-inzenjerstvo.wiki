@@ -5,21 +5,21 @@ _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+## 1. sastanak
+* **Datum:** 10. listopada 2025.
+* **Prisustvovali** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
+* **Teme sastanka:**  
+  * upoznavanje članova
+  * raspodjela odgovornosti među članovima
+  * odabir voditelja
+  * uspostavljena WhatsApp grupa za komunikaciju svih članova
+
+
+## 2. sastanak
+* **Datum:** 10. listopada 2025.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
+* **Teme sastanka:**
+  * sastanak s asistentom i demosom - uputili nas bolje u zadatak
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -28,39 +28,30 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > TODO: primjer
 
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
-
+| Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
+|-----------------------|------------------|------------------|------------------|------------------|------------------|------------------|
+|Upravljanje projektom  |                  |                  |                  |                  |                  |                  |
+|Opis projektnog zadatka|                  |                  |                  |                  |                  |                  |
+|Funkcionalni zahtjevi  |                  |                  |                  |                  |                  |                  |
+|Opis pojedinih obrazaca|                  |                  |                  |                  |                  |                  |
+|Dijagram obrazaca      |                  |                  |                  |                  |                  |                  |
+|Sekvencijski dijagrami |                  |                  |                  |                  |                  |                  |
+|Opis ostalih zahtjeva  |                  |                  |                  |                  |                  |                  |
+|Opis ostalih zahtjeva  |                  |                  |                  |                  |                  |                  |
+|Arhitektura i dizajn sustava|             |                  |                  |                  |                  |                  |                  
+|Baza podataka          |                  |                  |                  |                  |                  |                  |
+|Dijagram razreda       |                  |                  |                  |                  |                  |                  |
+|Dijagram stanja        |                  |                  |                  |                  |                  |                  |
+|Dijagram aktivnosti    |                  |                  |                  |                  |                  |                  |
+|Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
+|Korištene tehnologije i alati|            |                  |                  |                  |                  |                  |                  
+|Ispitivanje programskog rješenja|         |                  |                  |                  |                  |                  |                  
+|Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
+|Upute za puštanje u pogon|                |                  |                  |                  |                  |                  |                  
+|Dnevnik sastajanja     |                  |                  |                  |                  |                  |                  |
+|Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
+|Popis literature       |                  |                  |                  |                  |                  |                  |
+|Dodatne stavke kako ste podijelili|       |                  |                  |                  |                  |                  |                  
 
 # Dijagram pregleda promjena 
 
