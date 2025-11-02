@@ -7,7 +7,8 @@
 |  0.5 | Napisani funckijski i nefunckijski zahtjevi | Lovre Baus | 24.10.2025. |
 |  0.6 | Započet prikaz aktivnosti grupe | Lovre Baus | 24.10.2025. |
 |  0.7 | Započet dnevnik promjene dokumentacije | Lovre Baus | 24.10.2025. |
-|  0.8 | Skoro dovršen opis projektnog zadatka| Ana Smoljo | 26.10.2025. |
+|  0.8 | Napravljen ERD model baze podataka| Ana Smoljo | 31.10.2025. |
+|  0.9 | Skoro dovršen opis projektnog zadatka| Ana Smoljo | 2.11.2025. |
 
 
 
