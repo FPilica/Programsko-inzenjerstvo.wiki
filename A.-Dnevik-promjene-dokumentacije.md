@@ -7,6 +7,8 @@
 |  0.5 | Napisani funckijski i nefunckijski zahtjevi | Lovre Baus | 24.10.2025. |
 |  0.6 | Započet prikaz aktivnosti grupe | Lovre Baus | 24.10.2025. |
 |  0.7 | Započet dnevnik promjene dokumentacije | Lovre Baus | 24.10.2025. |
+|  0.8 | Skoro dovršen | Ana Smoljo | 26.10.2025. |
+
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
