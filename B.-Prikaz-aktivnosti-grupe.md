@@ -21,6 +21,29 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * **Teme sastanka:**
   * sastanak s asistentom i demosom - uputili nas bolje u zadatak
 
+## 3. sastanak
+* **Datum:** 17. listopada 2025.
+* **Prisustvovali:** I.Lukić
+* **Teme sastanka:**
+  * online sastanak sa asistentom
+  * NADOPISATI
+
+## 4. sastanak
+* **Datum:** 24. listopada 2025.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
+* **Teme sastanka:**
+  * sastanak sa asistentom i demosom
+  * prezentiranje dosadanšjeg rada
+  * prolazak kroz funkcionalne i ne funkcionalne zahtjeve
+  * dogovoreno da ubrzo krenemo sa radom na implementaciji
+
+## 5. sastanak
+* **Datum:** 31. listopada 2025.
+* **Prisustvovali:** F.Pilica
+* **Teme sastanka:**
+  * online sastanak sa asistentom i demosom
+  * NADOPISATI
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
