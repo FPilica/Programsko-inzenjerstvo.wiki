@@ -9,6 +9,7 @@
 |  0.7 | Započet dnevnik promjene dokumentacije | Lovre Baus | 24.10.2025. |
 |  0.8 | Napravljen ERD model baze podataka| Ana Smoljo | 31.10.2025. |
 |  0.9 | Skoro dovršen opis projektnog zadatka| Ana Smoljo | 2.11.2025. |
+|  1.0 | Nadopunjena analiza zahtjeva sa dionicima i aktorima| Lovre Baus | 6.11.2025. |
 
 
 
