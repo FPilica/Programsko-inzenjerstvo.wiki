@@ -10,9 +10,9 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * **Prisustvovali** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
 * **Teme sastanka:**  
   * upoznavanje članova
-  * raspodjela odgovornosti među članovima
+  * raspodjela članova tima na backend i frontend
   * odabir voditelja
-  * uspostavljena WhatsApp grupa za komunikaciju svih članova
+  * uspostavljena WhatsApp i Discord grupa za komunikaciju svih članova
 
 
 ## 2. sastanak
@@ -20,13 +20,15 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
 * **Teme sastanka:**
   * sastanak s asistentom i demosom - uputili nas bolje u zadatak
+  * uspostava GitHuba
+
 
 ## 3. sastanak
 * **Datum:** 17. listopada 2025.
-* **Prisustvovali:** I.Lukić
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
 * **Teme sastanka:**
   * online sastanak sa asistentom
-  * NADOPISATI
+  * definiranje funkcijskih i nefunkcijskih zahtjeva
 
 ## 4. sastanak
 * **Datum:** 24. listopada 2025.
