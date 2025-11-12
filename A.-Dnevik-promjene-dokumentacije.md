@@ -16,7 +16,7 @@
 |  1.4 | Napravljena većina dijagrama obrazaca uporabe | Fran Pilica | 12.11.2025. |
 |  1.5 | Napisan opis obrazaca uporabe | Lovre Baus | 12.11.2025. |
 |  1.5 | Napravljen jedan UML dijagram aktivnosti | Karlo Ivančić | 12.11.2025. |
-
+|  1.5 | Napravljen dijagram obrazaca uporabe za korisničke uloge | Ivan Lukić | 12.11.2025.|
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
