@@ -11,6 +11,11 @@
 |  0.9 | Skoro dovršen opis projektnog zadatka| Ana Smoljo | 2.11.2025. |
 |  1.0 | Nadopunjena analiza zahtjeva sa dionicima i aktorima| Lovre Baus | 6.11.2025. |
 |  1.1 | Nadopunjena aktivnost grupe | Lovre Baus | 6.11.2025. |
+|  1.2 | Napisana arhitektura sustava | Ana Smoljo | 12.11.2025. |
+|  1.3 | Razrađena baza podataka, napravljen dijagram baze podataka | Ana Smoljo | 12.11.2025. |
+|  1.4 | Napravljena većina dijagrama obrazaca uporabe | Fran Pilica | 12.11.2025. |
+|  1.5 | Napisan opis obrazaca uporabe | Lovre Baus | 12.11.2025. |
+|  1.5 | Napravljen jedan UML dijagram aktivnosti | Karlo Ivančić | 12.11.2025. |
 
 
 
