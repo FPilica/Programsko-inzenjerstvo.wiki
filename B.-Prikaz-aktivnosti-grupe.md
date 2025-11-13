@@ -76,15 +76,15 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dijagram aktivnosti    |                  |                  |                  |                  |                  |                  |
 |Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
 |Korištene tehnologije i alati|            |                  |                  |                  |                  |                  |                  
-|Ispitivanje programskog rješenja|         |     1            |                  |                  |                  |                  |                  
+|Ispitivanje programskog rješenja|         |     1            |                  |                  |      1           |                  |                  
 |Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
 |Upute za puštanje u pogon|                |                  |                  |                  |                  |                  |                  
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |                  |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|        |     8            |                  |                  |                  |                  |          
+|Istraživanje tehnologija i učenje|        |     8            |                  |                  |      12          |                  |          
 |Dizajn                 |                  |     13           |                  |                  |                  |                  |          
-|Frontend               |                  |     34           |                  |                  |                  |                  |  
+|Frontend               |                  |     34           |                  |                  |      17          |                  |  
 |Backend                |                  |                  |                  |                  |                  |                  |                   
 |Puštanje aplikacije u pogon|              |                  |                  |                  |                  |                  |    
                       
