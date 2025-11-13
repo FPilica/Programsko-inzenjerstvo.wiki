@@ -65,7 +65,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Upravljanje projektom  |                  |                  |                  |                  |                  |                  |
 |Opis projektnog zadatka|                  |                  |                  |                  |                  |                  |
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
-|Opis pojedinih obrazaca|                  |      6           |                  |                  |                  |                  |
+|Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
 |Dijagram obrazaca      |                  |                  |                  |                  |                  |                  |
 |Sekvencijski dijagrami |                  |                  |                  |                  |                  |                  |
 |Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
