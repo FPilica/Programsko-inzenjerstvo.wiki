@@ -64,12 +64,11 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |-----------------------|------------------|------------------|------------------|------------------|------------------|------------------|
 |Upravljanje projektom  |                  |                  |                  |                  |                  |                  |
 |Opis projektnog zadatka|                  |                  |                  |                  |                  |                  |
-|Funkcionalni zahtjevi  |                  |                  |                  |                  |                  |                  |
-|Opis pojedinih obrazaca|                  |                  |                  |                  |                  |                  |
+|Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
+|Opis pojedinih obrazaca|                  |      6           |                  |                  |                  |                  |
 |Dijagram obrazaca      |                  |                  |                  |                  |                  |                  |
 |Sekvencijski dijagrami |                  |                  |                  |                  |                  |                  |
-|Opis ostalih zahtjeva  |                  |                  |                  |                  |                  |                  |
-|Opis ostalih zahtjeva  |                  |                  |                  |                  |                  |                  |
+|Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
 |Arhitektura i dizajn sustava|             |                  |                  |                  |                  |                  |                  
 |Baza podataka          |                  |                  |                  |                  |                  |                  |
 |Dijagram razreda       |                  |                  |                  |                  |                  |                  |
@@ -77,17 +76,16 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dijagram aktivnosti    |                  |                  |                  |                  |                  |                  |
 |Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
 |Korištene tehnologije i alati|            |                  |                  |                  |                  |                  |                  
-|Ispitivanje programskog rješenja|         |                  |                  |                  |                  |                  |                  
+|Ispitivanje programskog rješenja|         |     1            |                  |                  |                  |                  |                  
 |Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
 |Upute za puštanje u pogon|                |                  |                  |                  |                  |                  |                  
-|Dnevnik sastajanja     |                  |                  |                  |                  |                  |                  |
+|Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |                  |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|        |                  |                  |                  |                  |                  |          
-|Dizajn                 |                  |                  |                  |                  |                  |                  |          
-|Frontend               |                  |                  |                  |                  |                  |                  |  
-|Backend                |                  |                  |                  |                  |                  |                  |          
-|Ispitivanje            |                  |                  |                  |                  |                  |                  |          
+|Istraživanje tehnologija i učenje|        |     8            |                  |                  |                  |                  |          
+|Dizajn                 |                  |     13           |                  |                  |                  |                  |          
+|Frontend               |                  |     34           |                  |                  |                  |                  |  
+|Backend                |                  |                  |                  |                  |                  |                  |                   
 |Puštanje aplikacije u pogon|              |                  |                  |                  |                  |                  |    
                       
 
