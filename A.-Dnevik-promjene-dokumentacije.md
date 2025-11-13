@@ -15,8 +15,11 @@
 |  1.3 | Razrađena baza podataka, napravljen dijagram baze podataka | Ana Smoljo | 12.11.2025. |
 |  1.4 | Napravljena većina dijagrama obrazaca uporabe | Fran Pilica | 12.11.2025. |
 |  1.5 | Napisan opis obrazaca uporabe | Lovre Baus | 12.11.2025. |
-|  1.5 | Napravljen jedan UML dijagram aktivnosti | Karlo Ivančić | 12.11.2025. |
-|  1.5 | Napravljen dijagram obrazaca uporabe za korisničke uloge | Ivan Lukić | 12.11.2025.|
+|  1.6 | Napravljen jedan UML dijagram aktivnosti | Karlo Ivančić | 12.11.2025. |
+|  1.7 | Napravljen dijagram obrazaca uporabe za korisničke uloge | Ivan Lukić | 12.11.2025.|
+|  1.8 | Napravljen dijagram obrazaca uporabe za osnovne poslovne procese | Elizej Kolić | 13.11.2025.|
+|  1.9 | Napravljen sekvencijski dijagram za korištenje kalendara | Karlo Ivančić | 13.11.2025. |
+|  2.0 | Napisana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe, dorađen opis obrazaca uporabe | Lovre Baus | 13.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
