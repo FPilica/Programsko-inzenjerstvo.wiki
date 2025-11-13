@@ -1,5 +1,5 @@
-| Rev. | Opis promjene/dodatka           | Autori  | Datum      |
-| ---- |:--------------------------------|:------- |:---------- |
+| Rev. | Opis promjene/dodatka        | Autori  | Datum      |
+| ---- |:-----------------------------|:------- |:---------- |
 |  0.1 | Napravljen Github, kostur projekta, README, Licenca | Fran Pilica | 10.10.2025. |
 |  0.2 | Napravljen wiki page | Ivan Lukić | 22.10.2025. |
 |  0.3 | Napravljen wiki predložak  |Lovre Baus| 22.10.2025 |
