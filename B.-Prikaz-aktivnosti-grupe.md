@@ -46,6 +46,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * online sastanak sa asistentom i demosom
   * NADOPISATI
 
+## 6. sastanak
+* **Datum:** 7. studenog 2025.
+* **Prisustvovali:** F.Pilica
+* **Teme sastanka:**
+  * online sastanak sa asistentom i demosom
+  * NADOPISATI
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -76,7 +83,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dnevnik sastajanja     |                  |                  |                  |                  |                  |                  |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Dodatne stavke kako ste podijelili|       |                  |                  |                  |                  |                  |                  
+|Istraživanje tehnologija i učenje|        |                  |                  |                  |                  |                  |          
+|Dizajn                 |                  |                  |                  |                  |                  |                  |          
+|Frontend               |                  |                  |                  |                  |                  |                  |  
+|Backend                |                  |                  |                  |                  |                  |                  |          
+|Ispitivanje            |                  |                  |                  |                  |                  |                  |          
+|Puštanje aplikacije u pogon|              |                  |                  |                  |                  |                  |    
+                      
 
 # Dijagram pregleda promjena 
 
