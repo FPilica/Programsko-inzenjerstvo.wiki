@@ -21,11 +21,3 @@
 |  1.9 | Napravljen sekvencijski dijagram za korištenje kalendara | Karlo Ivančić | 13.11.2025. |
 |  2.0 | Napisana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe, dorađen opis obrazaca uporabe | Lovre Baus | 13.11.2025. |
 
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
