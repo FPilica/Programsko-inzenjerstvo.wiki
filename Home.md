@@ -11,5 +11,12 @@ Welcome to the Programsko-inzenjerstvo wiki!
 Tim: <TG07.4>
 
 i na kvadrat
+### Članovi
+1. Fran Pilica - voditelj, backend
+2. Karlo Ivančić - backend
+3. Ana Smoljo - backend
+4. Lovre Baus - frontend
+5. Elizej Kojić - frontend
+6. Ivan Lukić - frontend
 
 Nastavnik: Vlado Sruk
