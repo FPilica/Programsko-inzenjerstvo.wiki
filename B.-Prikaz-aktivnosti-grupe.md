@@ -62,31 +62,31 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
 |-----------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-|Upravljanje projektom  |                  |                  |                  |                  |                  |                  |
-|Opis projektnog zadatka|                  |                  |                  |                  |                  |                  |
+|Upravljanje projektom  |       2          |                  |                  |                  |                  |                  |
+|Opis projektnog zadatka|                  |                  |                  |                  |                  |         5        |
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
 |Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
-|Dijagram obrazaca      |                  |                  |                  |                  |                  |                  |
-|Sekvencijski dijagrami |                  |                  |                  |                  |                  |                  |
+|Dijagram obrazaca      |       5          |                  |                  |                  |                  |                  |
+|Sekvencijski dijagrami |                  |                  |                  |                  |                  |         2        |
 |Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
-|Arhitektura i dizajn sustava|             |                  |                  |                  |                  |                  |                  
-|Baza podataka          |                  |                  |                  |                  |                  |                  |
-|Dijagram razreda       |                  |                  |                  |                  |                  |                  |
+|Arhitektura i dizajn sustava|             |                  |                  |                  |                  |          4       |                  
+|Baza podataka          |                  |                  |                  |                  |                  |          5       |
+|Dijagram razreda       |          1       |                  |                  |                  |                  |          1       |
 |Dijagram stanja        |                  |                  |                  |                  |                  |                  |
 |Dijagram aktivnosti    |                  |                  |                  |                  |                  |                  |
 |Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
-|Korištene tehnologije i alati|            |                  |                  |                  |                  |                  |                  
+|Korištene tehnologije i alati|     1      |                  |                  |                  |                  |       1          |                  
 |Ispitivanje programskog rješenja|         |     1            |                  |                  |      1           |                  |                  
 |Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
-|Upute za puštanje u pogon|                |                  |                  |                  |                  |                  |                  
-|Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |                  |
+|Upute za puštanje u pogon|        2       |                  |                  |                  |                  |                  |                  
+|Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|        |     8            |                  |                  |      12          |                  |          
-|Dizajn                 |                  |     13           |                  |                  |                  |                  |          
+|Istraživanje tehnologija i učenje|    4   |     8            |                  |                  |      12          |          8       |          
+|Dizajn                 |                  |     13           |                  |                  |                  |          1       |          
 |Frontend               |                  |     34           |                  |                  |      17          |                  |  
-|Backend                |                  |                  |                  |                  |                  |                  |                   
-|Puštanje aplikacije u pogon|              |                  |                  |                  |                  |                  |    
+|Backend                |            30    |                  |                  |                  |                  |       15         |                   
+|Puštanje aplikacije u pogon|         5    |                  |                  |                  |                  |                  |    
                       
 
 # Dijagram pregleda promjena 
