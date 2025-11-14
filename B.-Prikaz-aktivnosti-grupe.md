@@ -52,7 +52,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
 * **Teme sastanka:**
   * dogovor oko postavljanja finalne verzije dokumentacije
-  * dogovor oko promjene dodatne funkcionalnost
+  * dogovor oko promjene dodatne funkcionalnosti
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
