@@ -68,13 +68,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
 |Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
 |Dijagram obrazaca      |       5          |                  |                  |                  |                  |                  |
-|Sekvencijski dijagrami |                  |                  |                  |                  |                  |         2        |
+|Sekvencijski dijagrami |                  |                  |         1        |                  |                  |         2        |
 |Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
 |Arhitektura i dizajn sustava|             |                  |                  |                  |                  |          4       |                  
-|Baza podataka          |                  |                  |                  |                  |                  |          5       |
+|Baza podataka          |                  |                  |         1        |                  |                  |          5       |
 |Dijagram razreda       |          1       |                  |                  |                  |                  |          1       |
-|Dijagram stanja        |                  |                  |                  |                  |                  |                  |
-|Dijagram aktivnosti    |                  |                  |                  |                  |                  |                  |
+|Dijagram stanja        |                  |                  |          1.5     |                  |                  |                  |
+|Dijagram aktivnosti    |                  |                  |          1.5     |                  |                  |                  |
 |Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
 |Korištene tehnologije i alati|     1      |                  |                  |                  |                  |       1          |                  
 |Ispitivanje programskog rješenja|         |     1            |                  |                  |      1           |                  |                  
@@ -83,10 +83,10 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|    4   |     8            |                  |                  |      14          |          8       |          
+|Istraživanje tehnologija i učenje|    4   |     8            |       12         |                  |      14          |          8       |          
 |Dizajn                 |                  |     13           |                  |                  |                  |          1       |          
 |Frontend               |                  |     34           |                  |                  |      23          |                  |  
-|Backend                |            30    |                  |                  |                  |                  |       15         |                   
+|Backend                |            30    |                  |       15         |                  |                  |       15         |                   
 |Puštanje aplikacije u pogon|         5    |                  |                  |                  |                  |                  |    
                       
 
