@@ -68,7 +68,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
 |Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
 |Dijagram obrazaca      |       5          |                  |                  |        2         |                  |                  |
-|Sekvencijski dijagrami |                  |                  |         1        |        3         |                  |         2        |
+|Sekvencijski dijagrami |                  |      1           |         1        |        3         |                  |         2        |
 |Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
 |Arhitektura i dizajn sustava|             |                  |                  |                  |                  |          4       |                  
 |Baza podataka          |                  |                  |         1        |                  |                  |          5       |
