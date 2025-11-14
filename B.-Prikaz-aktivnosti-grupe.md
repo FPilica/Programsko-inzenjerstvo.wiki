@@ -39,19 +39,20 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * prolazak kroz funkcionalne i ne funkcionalne zahtjeve
   * dogovoreno da ubrzo krenemo sa radom na implementaciji
 
+
 ## 5. sastanak
 * **Datum:** 31. listopada 2025.
-* **Prisustvovali:** F.Pilica
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
 * **Teme sastanka:**
-  * online sastanak sa asistentom i demosom
-  * NADOPISATI
+  * spajanje frontenda i backenda
+  * Login i Register stranice
 
 ## 6. sastanak
-* **Datum:** 7. studenog 2025.
-* **Prisustvovali:** F.Pilica
+* **Datum:** 14. studenog 2025.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
 * **Teme sastanka:**
-  * online sastanak sa asistentom i demosom
-  * NADOPISATI
+  * dogovor oko postavljanja finalne verzije dokumentacije
+  * dogovor oko promjene dodatne funkcionalnost
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
