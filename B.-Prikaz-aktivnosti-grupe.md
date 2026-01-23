@@ -85,7 +85,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Popis literature       |                  |                  |                  |                  |                  |                  |
 |Istraživanje tehnologija i učenje|    4   |     13            |       12         |         8        |      14          |          8       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
-|Frontend               |                  |     94           |                  |          7       |      23          |                  |  
+|Frontend               |                  |     99           |                  |          7       |      23          |                  |  
 |Backend                |            30    |                  |       15         |                  |                  |       15         |                   
 |Puštanje aplikacije u pogon|         5    |                  |                  |                  |                  |                  |    
                       
