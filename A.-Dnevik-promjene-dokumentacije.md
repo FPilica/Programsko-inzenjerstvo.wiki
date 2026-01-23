@@ -23,4 +23,7 @@
 |  2.1 | Napravljen sekvencijski dijagram za korištenje kalendara | Karlo Ivančić | 13.11.2025. |
 |  2.2 | Napisana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe, dorađen opis obrazaca uporabe | Lovre Baus | 13.11.2025. |
 |  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
+|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
+|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
+|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
 
