@@ -25,6 +25,6 @@
 |  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
 |  2.4 | Popravljena grupacija nefunkcijskih zahtjeva | Ana Smoljo | 20.1.2026 |
 |  2.5 | Ispravljene gramatičke pogreške | Ana Smoljo | 20.1.2026 |
-|  2.6 | Dodani sekvnecijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
-|  2.6 | Dodani sekvnecijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
-
+|  2.6 | Dodani sekvencijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
+|  2.7 | Detaljizacija arhitekture sustava | Karlo Ivančić | 21.1.2026 |
+|  2.8 | Izmijenjene aktivnosti | Ana Smoljo | 23.1.2026 |
