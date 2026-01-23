@@ -83,10 +83,10 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|    4   |     13            |       12         |         8        |      14          |          8       |          
+|Istraživanje tehnologija i učenje|    4   |     13            |       14         |         8        |      14          |          8       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
 |Frontend               |                  |     99           |                  |          7       |      23          |                  |  
-|Backend                |            30    |                  |       15         |                  |                  |       15         |                   
+|Backend                |            30    |                  |       20         |                  |                  |       15         |                   
 |Puštanje aplikacije u pogon|         5    |                  |                  |                  |                  |                  |    
                       
 
