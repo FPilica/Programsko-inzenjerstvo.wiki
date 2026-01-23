@@ -121,10 +121,8 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="915" height="943" alt="image" src="https://github.com/user-attachments/assets/7e2e023d-b76e-40c1-8781-88c44647ec6a" />
+
 
 # Kjučni izazovi i rješenja
 
