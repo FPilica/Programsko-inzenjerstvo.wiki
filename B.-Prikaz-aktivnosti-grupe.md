@@ -78,10 +78,16 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 # Plan rada
 | Tjedan               | Aktinost na projektu     | Angažirani članovi      | 
 |-----------------------|------------------|------------------|
-|1  |       2          |                  |   
-|1  |       2          |                  |  
-|1  |       2          |                  |  
-|1  |       2          |                  |   
+|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         |                  |   
+|4  |       razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji          |                  |  
+|5  |         dizajniranje aplikacije, login i register stranice, dodanaautentifikacija korisnika        |                  |  
+|6  |       2rad na dokumentaciji, povezivanje baze s aplikacijom         |                  |  
+|7 |       2          |                  |   
+|8  |       2          |                  |   
+|9  |       2          |                  |   
+|10  |       2          |                  | 
+|11  |       2          |                  |   
+|12  |       2          |                  |      
 
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
