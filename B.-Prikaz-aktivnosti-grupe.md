@@ -54,6 +54,27 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * dogovor oko postavljanja finalne verzije dokumentacije
   * dogovor oko promjene dodatne funkcionalnosti
 
+## 7. sastanak
+* **Datum:** 12. prosinca 2025.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
+* **Teme sastanka:**
+  * sastanak s asistentom i demosom
+  * prikaz napretka i statusa projekta
+
+## 8. sastanak
+* **Datum:** 19. prosinca 2025.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
+* **Teme sastanka:**
+  * sastanak s asistentom i demosom
+  * prikaz napretka i statusa projekta
+
+## 9. sastanak
+* **Datum:** 9. siječnja 2026.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
+* **Teme sastanka:**
+  * prikaz alpha verzije aplikacije
+  * dogovor oko završetka i opsega funkcionalnosti
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
