@@ -76,10 +76,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * dogovor oko završetka i opsega funkcionalnosti
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+| Tjedan               | Aktinost na projektu     | Angažirani članovi      | 
+|-----------------------|------------------|------------------|
+|1  |       2          |                  |   
+|1  |       2          |                  |  
+|1  |       2          |                  |  
+|1  |       2          |                  |   
 
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
