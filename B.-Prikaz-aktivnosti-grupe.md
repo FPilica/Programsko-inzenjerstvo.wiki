@@ -75,19 +75,26 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * prikaz alpha verzije aplikacije
   * dogovor oko završetka i opsega funkcionalnosti
 
+## 10. sastanak
+* **Datum:** 16. siječnja 2026.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
+* **Teme sastanka:**
+  * prikaz napretka alpha verzije
+  * dogovor oko završnih detalja i konačne upute
+
 # Plan rada
 | Tjedan               | Aktivnost na projektu     | Angažirani članovi      | 
 |-----------------------|------------------|------------------|
-|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         | FP, LB, KI, EK, IL, AS                 |   
-|4  |       razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji          |                  |  
-|5  |         dizajniranje aplikacije, login i register stranice, dodana autentifikacija korisnika        |                  |  
-|6  |       rad na dokumentaciji, povezivanje baze s aplikacijom         |                  |  
-|7 |       2          |                  |   
-|8  |       2          |                  |   
-|9  |       2          |                  |   
-|10  |       2          |                  | 
-|11  |       2          |                  |   
-|12  |       2          |                  |      
+|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         | FP, LB, KI, EK, IL, AS  |   
+|4  |       razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji          | FP, LB, KI, EK, IL, AS  |  
+|5  |         dizajniranje aplikacije, login i register stranice, dodana autentifikacija korisnika        | FP, LB, KI, IL, AS  |  
+|6  |       rad na dokumentaciji, povezivanje baze s aplikacijom         | FP, LB, KI, EK, IL, AS   |  
+|7 |            |                  |   
+|8  |         |                  |   
+|9  |            |                  |   
+|10  |       dodana stranica za sadržaj, razrađeni dashboard i uvodni upitnik    | FP, LB, KI, EK, IL, AS   | 
+|11  |       dodane user i admin role, mogućnost filtriranja sadržaja i editovanja profila te kalendar sa događajima    |  FP, LB, KI, IL, AS    |   
+|12  |       dodane statistike i daily check-in, rad na dokumentaciji  |  FP, LB, KI, EK, IL, AS     |      
 
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
@@ -112,11 +119,11 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|    5   |     13            |       14         |         8        |      17          |          8       |          
+|Istraživanje tehnologija i učenje|    5   |     13            |       14         |        13        |      17          |          8       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
-|Frontend               |                  |     99           |                  |          7       |      31          |                  |  
+|Frontend               |                  |     99           |                  |         27       |      31          |                  |  
 |Backend                |            45    |                  |       20         |                  |                  |       15         |                   
-|Puštanje aplikacije u pogon|         10    |                  |                  |                  |                  |                  |    
+|Puštanje aplikacije u pogon|         10    |                  |                  |                  |                  |                  |      
                       
 
 # Dijagram pregleda promjena 
