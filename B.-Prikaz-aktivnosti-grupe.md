@@ -92,7 +92,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
 |-----------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-|Upravljanje projektom  |       2          |                  |                  |                  |                  |                  |
+|Upravljanje projektom  |       5          |                  |                  |                  |                  |                  |
 |Opis projektnog zadatka|                  |                  |                  |                  |                  |         5        |
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
 |Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
@@ -112,11 +112,11 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
 |Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|    4   |     13            |       14         |         8        |      17          |          8       |          
+|Istraživanje tehnologija i učenje|    5   |     13            |       14         |         8        |      17          |          8       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
 |Frontend               |                  |     99           |                  |          7       |      31          |                  |  
-|Backend                |            30    |                  |       20         |                  |                  |       15         |                   
-|Puštanje aplikacije u pogon|         5    |                  |                  |                  |                  |                  |    
+|Backend                |            45    |                  |       20         |                  |                  |       15         |                   
+|Puštanje aplikacije u pogon|         10    |                  |                  |                  |                  |                  |    
                       
 
 # Dijagram pregleda promjena 
