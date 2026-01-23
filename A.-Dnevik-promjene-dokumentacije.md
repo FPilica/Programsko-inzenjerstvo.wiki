@@ -28,3 +28,4 @@
 |  2.6 | Dodani sekvencijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
 |  2.7 | Detaljizacija arhitekture sustava | Karlo Ivančić | 21.1.2026 |
 |  2.8 | Izmijenjene aktivnosti | Ana Smoljo | 23.1.2026 |
+|  2.9 | Ažurirane upute za puštanje u pogon | Fran Pilica | 23.1.2026 |
