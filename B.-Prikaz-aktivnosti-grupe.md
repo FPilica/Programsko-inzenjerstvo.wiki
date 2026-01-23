@@ -35,7 +35,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić
 * **Teme sastanka:**
   * sastanak sa asistentom i demosom
-  * prezentiranje dosadanšjeg rada
+  * prezentiranje dosadašnjeg rada
   * prolazak kroz funkcionalne i ne funkcionalne zahtjeve
   * dogovoreno da ubrzo krenemo sa radom na implementaciji
 
@@ -76,12 +76,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * dogovor oko završetka i opsega funkcionalnosti
 
 # Plan rada
-| Tjedan               | Aktinost na projektu     | Angažirani članovi      | 
+| Tjedan               | Aktivnost na projektu     | Angažirani članovi      | 
 |-----------------------|------------------|------------------|
-|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         |                  |   
+|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         | FP, LB, KI, EK, IL, AS                 |   
 |4  |       razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji          |                  |  
-|5  |         dizajniranje aplikacije, login i register stranice, dodanaautentifikacija korisnika        |                  |  
-|6  |       2rad na dokumentaciji, povezivanje baze s aplikacijom         |                  |  
+|5  |         dizajniranje aplikacije, login i register stranice, dodana autentifikacija korisnika        |                  |  
+|6  |       rad na dokumentaciji, povezivanje baze s aplikacijom         |                  |  
 |7 |       2          |                  |   
 |8  |       2          |                  |   
 |9  |       2          |                  |   
