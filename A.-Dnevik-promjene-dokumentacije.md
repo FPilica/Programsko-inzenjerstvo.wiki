@@ -23,7 +23,8 @@
 |  2.1 | Napravljen sekvencijski dijagram za korištenje kalendara | Karlo Ivančić | 13.11.2025. |
 |  2.2 | Napisana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe, dorađen opis obrazaca uporabe | Lovre Baus | 13.11.2025. |
 |  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
-|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
-|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
-|  2.3 | Napisane upute za deployment | Fran Pilica | 13.11.2025 |
+|  2.4 | Popravljena grupacija nefunkcijskih zahtjeva | Ana Smoljo | 20.1.2026 |
+|  2.5 | Ispravljene gramatičke pogreške | Ana Smoljo | 20.1.2026 |
+|  2.6 | Dodani sekvnecijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
+|  2.6 | Dodani sekvnecijski dijagrami i opisi istih | Ana Smoljo | 20.1.2026 |
 
