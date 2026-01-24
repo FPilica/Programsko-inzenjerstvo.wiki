@@ -133,7 +133,5 @@
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+* Opis izazova: Najveći problem bio je smanjena angažiranost nekih članova tima. Također, nailazili smo na probleme sa spajanjem frontend-a i backend-a.
+* Rješenja: Smanjenu angažiranost rješili smo timskim razgovorom i dogovorom o budućoj angažiranosti kako bi svi znali što očekivati. Probleme sa spajanjem rješili smo zajedničkim radom i testiranjem.
