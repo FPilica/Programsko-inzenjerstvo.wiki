@@ -101,7 +101,7 @@
 |-----------------------|------------------|------------------|------------------|------------------|------------------|------------------|
 |Upravljanje projektom  |       5          |                  |                  |                  |                  |                  |
 |Opis projektnog zadatka|                  |                  |                  |                  |                  |         5        |
-|Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
+|Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  | 1                 |
 |Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |         1        |
 |Dijagram obrazaca      |       5          |                  |                  |        2         |                  |                  |
 |Sekvencijski dijagrami |                  |      1           |         1        |        3         |                  |         4        |
@@ -117,7 +117,7 @@
 |Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
 |Upute za puštanje u pogon|        2       |                  |                  |                  |                  |                  |                  
 |Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      3           |
-|Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
+|Zaključak i budući rad |                  |                  |                  |                  |                  | 1                 |
 |Popis literature       |                  |                  |                  |                  |                  |          1       |
 |Istraživanje tehnologija i učenje|    5   |     13           |       14         |        13        |      17          |          12       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
