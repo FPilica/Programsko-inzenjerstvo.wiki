@@ -1,10 +1,3 @@
-TO DO 
-
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 ## 1. sastanak
 * **Datum:** 10. listopada 2025.
 * **Prisustvovali** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
