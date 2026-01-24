@@ -83,18 +83,18 @@
   * raspodjela finalnih zadataka vezanih uz dokumentaciju
 
 # Plan rada
-| Tjedan               | Aktivnost na projektu     | Angažirani članovi      | 
+| Tjedan | Aktivnost na projektu | Angažirani članovi |
 |-----------------------|------------------|------------------|
-|3  | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva         | FP, LB, KI, EK, IL, AS  |   
-|4  |       razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji          | FP, LB, KI, EK, IL, AS  |  
-|5  |         dizajniranje aplikacije, login i register stranice, dodana autentifikacija korisnika        | FP, LB, KI, IL, AS  |  
-|6  |       rad na dokumentaciji, povezivanje baze s aplikacijom         | FP, LB, KI, EK, IL, AS   |  
-|7 |            |                  |   
-|8  |         |                  |   
-|9  |            |                  |   
-|10  |       dodana stranica za sadržaj, razrađeni dashboard i uvodni upitnik    | FP, LB, KI, EK, IL, AS   | 
-|11  |       dodane user i admin role, mogućnost filtriranja sadržaja i editovanja profila te kalendar sa događajima    |  FP, LB, KI, IL, AS    |   
-|12  |       dodane statistike i daily check-in, rad na dokumentaciji  |  FP, LB, KI, EK, IL, AS     |      
+| 3 | uspostava komunikacije među članovima tima, uspostava GitHub repozitorija, definiranje funkcijskih i nefunkcijskih zahtjeva | FP, LB, KI, EK, IL, AS |
+| 4 | razrada UML i sekvencijskih dijagrama, započet dizajn aplikacije, rad na dokumentaciji | FP, LB, KI, IL, AS |
+| 5 | dizajniranje aplikacije, login i register stranice, dodana autentifikacija korisnika | FP, LB, KI, IL, AS |
+| 6 | rad na dokumentaciji, povezivanje baze s aplikacijom | FP, LB, KI, EK, IL, AS |
+| 7 | dogovorena kolektivna pauza od ispita  |  |
+| 8 | dogovor o nastavku razvoja, rad na izgledu stranice sadržaja i prikladnih kontrolera | LB, AS, FP |
+| 9 | rad na kalendaru s događajima | LB, AS, KI, FP |
+| 10| razrađeni dashboard i uvodni upitnik | FP, LB, IL, AS |
+| 11| dodane role, mogućnost filtriranja sadržaja i uređivanje profila | FP, LB, KI, IL, AS |
+| 12| dodane statistike i daily check-in, rad na dokumentaciji | FP, LB, KI, EK, IL, AS |
 
 # Tablica aktivnosti
 | Zadatak               | Fran Pilica      | Lovre Baus       | Karlo Ivančić    | Elizej Kojić     | Ivan Lukić       | Ana Smoljo       |
@@ -102,27 +102,27 @@
 |Upravljanje projektom  |       5          |                  |                  |                  |                  |                  |
 |Opis projektnog zadatka|                  |                  |                  |                  |                  |         5        |
 |Funkcionalni zahtjevi  |                  |      6           |                  |                  |                  |                  |
-|Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |                  |
+|Opis pojedinih obrazaca|                  |      7           |                  |                  |                  |         1        |
 |Dijagram obrazaca      |       5          |                  |                  |        2         |                  |                  |
-|Sekvencijski dijagrami |                  |      1           |         1        |        3         |                  |         2        |
+|Sekvencijski dijagrami |                  |      1           |         1        |        3         |                  |         4        |
 |Opis ostalih zahtjeva  |                  |      1           |                  |                  |                  |                  |
-|Arhitektura i dizajn sustava|             |                  |                  |                  |                  |          4       |                  
-|Baza podataka          |                  |                  |         1        |                  |                  |          5       |
+|Arhitektura i dizajn sustava|             |                  |                  |                  |                  |          6       |                  
+|Baza podataka          |                  |                  |         1        |                  |                  |          8       |
 |Dijagram razreda       |          1       |                  |                  |                  |                  |          1       |
 |Dijagram stanja        |                  |                  |          1.5     |                  |                  |                  |
 |Dijagram aktivnosti    |                  |                  |          1.5     |                  |                  |                  |
-|Dijagram komponenti    |                  |                  |                  |                  |                  |                  |
+|Dijagram komponenti    |                  |                  |                  |                  |                  |        3         |
 |Korištene tehnologije i alati|     1      |                  |                  |                  |                  |       1          |                  
 |Ispitivanje programskog rješenja|         |     1            |                  |                  |      1           |                  |                  
 |Dijagram razmještaja   |                  |                  |                  |                  |                  |                  |
 |Upute za puštanje u pogon|        2       |                  |                  |                  |                  |                  |                  
-|Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      1           |
+|Dnevnik sastajanja     |                  |     0.5          |                  |                  |                  |      3           |
 |Zaključak i budući rad |                  |                  |                  |                  |                  |                  |
-|Popis literature       |                  |                  |                  |                  |                  |                  |
-|Istraživanje tehnologija i učenje|    5   |     13            |       14         |        13        |      17          |          8       |          
+|Popis literature       |                  |                  |                  |                  |                  |          1       |
+|Istraživanje tehnologija i učenje|    5   |     13           |       14         |        13        |      17          |          12       |          
 |Dizajn                 |                  |     15           |                  |                  |                  |          1       |          
 |Frontend               |                  |     99           |                  |         27       |      31          |                  |  
-|Backend                |            45    |                  |       20         |                  |                  |       15         |                   
+|Backend                |            45    |                  |       20         |                  |                  |      30          |                   
 |Puštanje aplikacije u pogon|         10    |                  |                  |                  |                  |                  |      
                       
 
