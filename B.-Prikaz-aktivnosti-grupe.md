@@ -82,6 +82,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
   * prikaz napretka alpha verzije
   * dogovor oko završnih detalja i konačne upute
 
+## 11. sastanak
+* **Datum:** 21. siječnja 2026.
+* **Prisustvovali:** F.Pilica, L.Baus, A.Smoljo, I.Lukić, K.Ivančić, E.Kojić
+* **Teme sastanka:**
+  * dogovor oko testiranja i popravljanja nađenih pogrešaka
+  * raspodjela finalnih zadataka vezanih uz dokumentaciju
+
 # Plan rada
 | Tjedan               | Aktivnost na projektu     | Angažirani članovi      | 
 |-----------------------|------------------|------------------|
